@@ -1,0 +1,360 @@
+@font-face {
+  font-family: "Inter 28pt";
+  src: url("../fonts/Inter28pt-SemiBold.woff2") format("woff2"),
+    url("../fonts/Inter28pt-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter 28pt";
+  src: url("../fonts/Inter28pt-Bold.woff2") format("woff2"),
+    url("../fonts/Inter28pt-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../fonts/PlayfairDisplay-Regular.woff2") format("woff2"),
+    url("../fonts/PlayfairDisplay-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../fonts/PlayfairDisplay-SemiBold.woff2") format("woff2"),
+    url("../fonts/PlayfairDisplay-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter 28pt";
+  src: url("../fonts/Inter28pt-Regular.woff2") format("woff2"),
+    url("../fonts/Inter28pt-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+$f-body: "Inter 28pt";
+$f-title: "Playfair Display";
+
+.f-title {
+  font-family: $f-title;
+}
+.f-body {
+  font-family: $f-body;
+}
+
+$cl-green: #08443c;
+$cl-yellow: #cfb78b;
+$cl-white: white;
+
+.cl-green {
+  color: $cl-green;
+}
+.cl-yellow {
+  color: $cl-yellow;
+}
+.cl-white {
+  color: $cl-white;
+}
+
+.pt-60 {
+  padding-top: 60px;
+}
+.py-60 {
+  padding-bottom: 60px;
+}
+.py-120 {
+  padding-bottom: 120px;
+}
+.pt-120 {
+  padding-top: 120px;
+}
+@media (max-width: 991px) {
+  .pt-60 {
+    padding-top: 40px;
+  }
+  .py-60 {
+    padding-bottom: 40px;
+  }
+  .py-120 {
+    padding-bottom: 70px;
+  }
+  .pt-120 {
+    padding-top: 70px;
+  }
+}
+
+* {
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-20: 20px;
+  --fs-26: 26px;
+  --fs-30: 30px;
+  --fs-40: 40px;
+  --fs-60: 60px;
+  --fs-80: 80px;
+  --fs-100: 100px;
+}
+@media (max-width: 991px) {
+  * {
+    --fs-12: 12px;
+    --fs-14: 13px;
+    --fs-16: 14px;
+    --fs-20: 16px;
+    --fs-26: 18px;
+    --fs-30: 25px;
+    --fs-40: 34px;
+    --fs-60: 40px;
+    --fs-80: 50px;
+    --fs-100: 60px;
+  }
+}
+@media (max-width: 1024px) {
+  * {
+    --fs-12: 12px;
+    --fs-14: 14px;
+    --fs-16: 16px;
+    --fs-20: 20px;
+    --fs-26: 24px;
+    --fs-30: 25px;
+    --fs-40: 34px;
+    --fs-60: 40px;
+    --fs-80: 50px;
+    --fs-100: 60px;
+  }
+}
+
+$fs-12: var(--fs-12);
+$fs-14: var(--fs-14);
+$fs-16: var(--fs-16);
+$fs-20: var(--fs-20);
+$fs-26: var(--fs-26);
+$fs-30: var(--fs-30);
+$fs-40: var(--fs-40);
+$fs-60: var(--fs-60);
+$fs-80: var(--fs-80);
+$fs-100: var(--fs-100);
+
+.fs-12 {
+  font-size: $fs-12;
+}
+.fs-14 {
+  font-size: $fs-14;
+}
+.fs-16 {
+  font-size: $fs-16;
+}
+.fs-26 {
+  font-size: $fs-26;
+}
+.fs-20 {
+  font-size: $fs-20;
+}
+.fs-30 {
+  font-size: $fs-30;
+}
+.fs-40 {
+  font-size: $fs-40;
+}
+.fs-60 {
+  font-size: $fs-60;
+}
+.fs-80 {
+  font-size: $fs-80;
+}
+.fs-100 {
+  font-size: $fs-100;
+}
+.fw-500 {
+  font-weight: 500;
+}
+.fw-600 {
+  font-weight: 600;
+}
+.fw-700 {
+  font-weight: 700;
+}
+
+@keyframes btn_link {
+  0% {
+    clip-path: polygon(
+      calc(100% - 12px - 8px) 0%,
+      calc(100% - 12px) 0%,
+      calc(100% - 12px - 16px) calc(100% - 12px),
+      calc(100% - 12px - 24px) calc(100% - 12px)
+    );
+  }
+  50% {
+    clip-path: polygon(
+      calc(50% - 12px - 8px) 0%,
+      calc(50% - 12px) 0%,
+      calc(50% - 12px - 16px) calc(100% - 12px),
+      calc(50% - 12px - 24px) calc(100% - 12px)
+    );
+  }
+  70% {
+    clip-path: polygon(45% 0%, 60% 0%, 60% 100%, 45% 100%);
+  }
+  100% {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+@keyframes btn_link_reverse {
+  0% {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+  50% {
+    clip-path: polygon(45% 0%, 60% 0%, 60% 100%, 45% 100%);
+  }
+  70% {
+    clip-path: polygon(
+      calc(50% - 12px - 8px) 0%,
+      calc(50% - 12px) 0%,
+      calc(50% - 12px - 16px) calc(100% - 12px),
+      calc(50% - 12px - 24px) calc(100% - 12px)
+    );
+  }
+  100% {
+    clip-path: polygon(
+      calc(100% - 12px - 8px) 0%,
+      calc(100% - 12px) 0%,
+      calc(100% - 12px - 16px) calc(100% - 12px),
+      calc(100% - 12px - 24px) calc(100% - 12px)
+    );
+  }
+}
+
+@keyframes bf_btn_link {
+  from {
+    opacity: 0;
+    z-index: 0;
+    clip-path: polygon(
+      calc(100% - 32px) 0%,
+      calc(100% - 32px + 8px) 0%,
+      calc(100% - 24px - 16px) calc(100% - 12px),
+      calc(100% - 24px - 24px) calc(100% - 12px)
+    );
+  }
+  to {
+    opacity: 1;
+    z-index: 2;
+    clip-path: polygon(
+      calc(100% - 12px - 8px) 0%,
+      calc(100% - 12px) 0%,
+      calc(100% - 12px - 16px) calc(100% - 12px),
+      calc(100% - 12px - 24px) calc(100% - 12px)
+    );
+  }
+}
+@keyframes bf_btn_link_reverse {
+  from {
+    display: block;
+  }
+  to {
+    display: none;
+  }
+}
+// css animation AOS
+.who {
+  img[data-aos="fade-up"] {
+    opacity: 0;
+    transform: translate(10px, 20px);
+
+    transition-property: transform, opacity;
+
+    &.aos-animate {
+      opacity: 1;
+      transform: translate(0);
+    }
+  }
+  .desc[data-aos="fade-up-right"] {
+    opacity: 0;
+    transform: translate(0, 20px);
+
+    transition-property: transform, opacity;
+
+    &.aos-animate {
+      opacity: 1;
+      transform: translate(0);
+    }
+  }
+}
+.about_sc_1 {
+  .item[data-aos="fade-up"] {
+    clip-path: polygon(56% 0%, 56% 0%, 47% 99%, 47% 100%);
+
+    &.aos-animate {
+      clip-path: polygon(12% 0%, 100% 0%, 88% 100%, 0% 100%);
+    }
+
+    // @media screen and (min-width: 768px) {
+    //   transform: translateX(100px);
+
+    //   &.aos-animate {
+    //     transform: translateX(0);
+    //   }
+    // }
+  }
+}
+.what {
+  .box_item[data-aos="new-animation"] {
+    clip-path: polygon(60% 0%, 60% 0%, 40% 100%, 40% 100%);
+
+    &.aos-animate {
+      clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+    }
+
+    // @media screen and (min-width: 768px) {
+    //   transform: translateX(100px);
+    //   &.aos-animate {
+    //     transform: translateX(0);
+    //   }
+    // }
+  }
+}
+
+.Core {
+  .card_[data-aos="new-animation"] {
+    clip-path: polygon(60% 0%, 60% 0%, 40% 100%, 40% 100%);
+
+    &.aos-animate {
+      clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+    }
+
+    // @media screen and (min-width: 768px) {
+    //   transform: translateX(100px);
+
+    //   &.aos-animate {
+    //     transform: translateX(0);
+    //   }
+    // }
+  }
+}
+
+.tab-content {
+  figure[data-aos="new-animation"] {
+    clip-path: polygon(60% 0%, 60% 0%, 40% 100%, 40% 100%);
+
+    &.aos-animate {
+      clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+    }
+
+    // @media screen and (min-width: 768px) {
+    //   transform: translateX(100px);
+
+    //   &.aos-animate {
+    //     transform: translateX(0);
+    //   }
+    // }
+  }
+}
